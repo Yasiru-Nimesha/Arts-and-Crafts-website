@@ -1,0 +1,39 @@
+.hero {
+    background-image: url('banner.jpg');
+    height: 400px;
+    background-size: cover;
+}
+h1 {
+    color: rgba(68, 6, 37, 0.815);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 140px;
+    text-align: center;
+    padding-top: 140px;
+    margin-top: 0;
+}
+h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+   
+}
+p {
+    color: rgb(5, 149, 201);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+}
+li {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+
+input[type=submit] {
+    background-color: coral;
+    color: aliceblue;
+    padding: 15px;
+}
+
+input[type=reset] {
+    background-color: rgb(250, 2, 2);
+    color: aliceblue;
+    padding: 15px;
+}
